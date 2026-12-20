@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all NOVA products. Search, filter by category and sort by price.">
+  <meta name="theme-color" content="#0b0a1a">
+  <title>Shop — NOVA</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <header class="page-header">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Shop</div>
+        <h1>Shop <span class="gradient-text">all products</span></h1>
+        <p>Search, filter and sort to find your next favourite thing.</p>
+      </header>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="search">Search products</label>
+          <input type="search" id="search" placeholder="Search products, e.g. headphones" autocomplete="off">
+        </div>
+        <div>
+          <label class="sr-only" for="sort">Sort products</label>
+          <select id="sort">
+            <option value="featured">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      <p class="result-info" id="result-info" aria-live="polite"></p>
+
+      <div class="product-grid" id="product-grid" style="padding-bottom:40px"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

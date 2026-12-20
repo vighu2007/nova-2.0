@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA — modern essentials across tech, fashion and home, delivered fast.">
+  <meta name="theme-color" content="#0b0a1a">
+  <title>NOVA — Shop the Future</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge"><i></i> New season drop is live</span>
+          <h1>Shop the <span class="gradient-text">future</span> of everyday style.</h1>
+          <p class="lead">Premium tech, fashion and home essentials — curated, affordable and delivered to your door across India.</p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-primary">Shop Now →</a>
+            <a href="#categories" class="btn btn-ghost">Browse Categories</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>12+</strong><span>Curated products</span></div>
+            <div><strong>4.5★</strong><span>Average rating</span></div>
+            <div><strong>48h</strong><span>Fast delivery</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="main-img" src="https://images.unsplash.com/photo-1528017486352-b49206ec821b?auto=format&fit=crop&w=900&h=900&q=70" onerror="this.onerror=null;this.src='assets/hero.svg'" alt="Wireless headphones — NOVA hero banner" width="800" height="800">
+          <div class="float-card fc-1"><span class="ico">🚚</span><div><b>Free delivery</b><small>on orders above ₹999</small></div></div>
+          <div class="float-card fc-2"><span class="ico">⭐</span><div><b>10,000+ happy</b><small>customers</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>✦ Free delivery above ₹999</span><span>✦ Cash on Delivery</span><span>✦ UPI payments</span><span>✦ Easy 7-day returns</span><span>✦ Use code NOVA10</span>
+        <span>✦ Free delivery above ₹999</span><span>✦ Cash on Delivery</span><span>✦ UPI payments</span><span>✦ Easy 7-day returns</span><span>✦ Use code NOVA10</span>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Shop by <span class="gradient-text">category</span></h2><p>Find exactly what you need — jump straight into a collection.</p></div>
+          <a href="shop.html" class="btn btn-ghost btn-sm">View all products</a>
+        </div>
+        <div class="cat-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><h2>Featured <span class="gradient-text">products</span></h2><p>Hand-picked favourites our customers love the most.</p></div>
+          <a href="shop.html" class="btn btn-ghost btn-sm">See more</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Promo -->
+    <section class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="promo reveal">
+          <div>
+            <h2>Winter Sale — up to 35% off</h2>
+            <p>Grab your favourite gadgets and fashion at unbeatable prices. Apply the code at cart and save even more.</p>
+            <a href="shop.html" class="btn">Start Saving →</a>
+          </div>
+          <div class="coupon"><small>Use code</small><strong>NOVA10</strong><small>for an extra 10% off</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why NOVA -->
+    <section class="section" style="padding-top:20px">
+      <div class="container features">
+        <div class="feature reveal"><span class="ico">🚚</span><h4>Fast Delivery</h4><p>Reaches most cities in 2–4 days.</p></div>
+        <div class="feature reveal"><span class="ico">💳</span><h4>Easy Payments</h4><p>Cash on Delivery or instant UPI.</p></div>
+        <div class="feature reveal"><span class="ico">🔄</span><h4>7-Day Returns</h4><p>Changed your mind? No problem.</p></div>
+        <div class="feature reveal"><span class="ico">🛡️</span><h4>Genuine Products</h4><p>Quality-checked before dispatch.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

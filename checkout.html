@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0a1a">
+  <title>Checkout — NOVA</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container">
+      <header class="page-header">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <a href="cart.html">Cart</a> / Checkout</div>
+        <h1>Secure <span class="gradient-text">checkout</span></h1>
+        <p>Enter your delivery details and choose a payment method.</p>
+      </header>
+
+      <div id="checkout-empty" class="empty" style="display:none;margin-top:26px;margin-bottom:70px">
+        <span class="ico">🛍️</span><h3>Nothing to check out</h3>
+        <p>Your cart is empty. Add a few products first.</p>
+        <a href="shop.html" class="btn btn-primary">Go to Shop</a>
+      </div>
+
+      <div class="checkout-layout" id="checkout-layout">
+        <form id="checkout-form" class="form-card" novalidate>
+          <h3>Delivery details</h3>
+          <div class="form-error" id="form-error" role="alert"></div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="e.g. Rohan Sharma" autocomplete="name" maxlength="60">
+              <div class="error-msg"></div>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="80">
+              <div class="error-msg"></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mobile">Mobile number</label>
+            <input id="mobile" name="mobile" type="tel" inputmode="numeric" placeholder="10-digit mobile number" autocomplete="tel-national" maxlength="10">
+            <div class="error-msg"></div>
+          </div>
+
+          <div class="field">
+            <label for="address">Full address</label>
+            <textarea id="address" name="address" rows="3" placeholder="House / flat no., street, area, landmark" autocomplete="street-address" maxlength="200"></textarea>
+            <div class="error-msg"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" placeholder="e.g. Mumbai" autocomplete="address-level2" maxlength="40">
+              <div class="error-msg"></div>
+            </div>
+            <div class="field">
+              <label for="pin">PIN code</label>
+              <input id="pin" name="pin" type="text" inputmode="numeric" placeholder="6-digit PIN" autocomplete="postal-code" maxlength="6">
+              <div class="error-msg"></div>
+            </div>
+          </div>
+
+          <h3 style="margin:10px 0 16px">Payment method</h3>
+          <div class="pay-options">
+            <label class="pay-option">
+              <input type="radio" name="payment" value="Cash on Delivery" checked>
+              <span class="box"><span class="ico">💵</span><span><b>Cash on Delivery</b><small>Pay when it arrives</small></span></span>
+            </label>
+            <label class="pay-option">
+              <input type="radio" name="payment" value="UPI">
+              <span class="box"><span class="ico">📲</span><span><b>UPI</b><small>GPay, PhonePe, Paytm</small></span></span>
+            </label>
+          </div>
+
+          <div class="upi-box" id="upi-box">
+            <div class="field">
+              <label for="upi">UPI ID</label>
+              <input id="upi" name="upi" type="text" placeholder="yourname@bank" autocomplete="off" maxlength="50">
+              <div class="error-msg"></div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="place-order" style="margin-top:8px">Place Order</button>
+          <p style="color:var(--muted);font-size:.8rem;text-align:center;margin-top:12px">Demo store — no real payment is taken.</p>
+        </form>
+
+        <aside class="summary" aria-label="Order summary" id="checkout-summary"></aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
